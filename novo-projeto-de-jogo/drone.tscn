@@ -66,3 +66,6 @@ sprite_frames = SubResource("SpriteFrames_itd1l")
 animation = &"fly"
 frame = 1
 frame_progress = 0.89780855
+
+[node name="InvulnerabilityTimer" type="Timer" parent="." unique_id=1647407950]
+one_shot = true

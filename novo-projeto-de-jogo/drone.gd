@@ -5,7 +5,6 @@ signal vidas_atualizadas(vidas)
 signal morreu
 
 @export var velocidade: float = 300.0
-@export var vidas: int = 3
 
 var pode_receber_dano: bool = true
 
@@ -14,11 +13,11 @@ var pode_receber_dano: bool = true
 
 
 func _ready():
-	vidas_atualizadas.emit(vidas)
+	vidas_atualizadas.emit(Global.health)
 
 
 func _physics_process(_delta):
-	if vidas <= 0:
+	if Global.health <= 0:
 		return
 
 	# Movimento somente para cima e para baixo
@@ -43,16 +42,30 @@ func receber_dano():
 	if not pode_receber_dano:
 		return
 
-	vidas -= 1
+	Global.health -= 1
 
-	vidas_atualizadas.emit(vidas)
+	# Impede que a vida fique negativa
+	Global.health = max(Global.health, 0)
 
-	pode_receber_dano = false
+	print("Vida restante: ", Global.health)
+
+	vidas_atualizadas.emit(Global.health)
+
+	pode_receber_dano = true
 	invulnerability_timer.start()
 
-	if vidas <= 0:
+	if Global.health <= 0:
 		morreu.emit()
+		die()
 
 
 func _on_invulnerability_timer_timeout():
 	pode_receber_dano = true
+
+
+func die():
+	print("Game Over - O drone morreu!")
+
+	Global.health = 3
+
+	get_tree().reload_current_scene()

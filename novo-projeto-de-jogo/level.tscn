@@ -4,6 +4,8 @@
 [ext_resource type="PackedScene" uid="uid://0daxw4ff8ex3" path="res://barrier.tscn" id="2_oi3di"]
 [ext_resource type="PackedScene" uid="uid://cmtedc2avds0h" path="res://drone.tscn" id="3_oi3di"]
 [ext_resource type="PackedScene" uid="uid://2wvp3407edd6" path="res://parallax_background.tscn" id="4_0b4ue"]
+[ext_resource type="PackedScene" uid="uid://dhc53kgwya7qn" path="res://inimigo.tscn" id="5_f2txt"]
+[ext_resource type="PackedScene" uid="uid://ddgwhod2rm1oc" path="res://HUD.tscn" id="6_1ainy"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0b4ue"]
 texture = ExtResource("1_vonw3")
@@ -19,6 +21,12 @@ texture = ExtResource("1_vonw3")
 [sub_resource type="TileSet" id="TileSet_itd1l"]
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_0b4ue")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_itd1l"]
+size = Vector2(33, 638)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5umrx"]
+size = Vector2(37, 636)
 
 [node name="Level" type="Node2D" unique_id=1160416476]
 
@@ -41,3 +49,35 @@ scale = Vector2(1, 2)
 position = Vector2(577, 327)
 
 [node name="ParallaxBackground" parent="." unique_id=1607002522 instance=ExtResource("4_0b4ue")]
+
+[node name="ParedeEsquerda" type="StaticBody2D" parent="." unique_id=1188731720]
+position = Vector2(17, 332)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ParedeEsquerda" unique_id=1831337367]
+position = Vector2(-1, 1)
+shape = SubResource("RectangleShape2D_itd1l")
+
+[node name="ParedeDireita" type="StaticBody2D" parent="." unique_id=1789137606]
+position = Vector2(1129, 327)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ParedeDireita" unique_id=1101199146]
+position = Vector2(1, 2)
+shape = SubResource("RectangleShape2D_5umrx")
+
+[node name="Inimigo" parent="." unique_id=1591290140 instance=ExtResource("5_f2txt")]
+position = Vector2(910, 369)
+scale = Vector2(2.6399927, 2.5199964)
+
+[node name="Inimigo2" parent="." unique_id=185357017 instance=ExtResource("5_f2txt")]
+position = Vector2(908.99994, 536)
+scale = Vector2(2.6399927, 2.5199964)
+
+[node name="Inimigo3" parent="." unique_id=1411731947 instance=ExtResource("5_f2txt")]
+position = Vector2(967.9999, 63.000004)
+scale = Vector2(2.6399927, 2.5199964)
+
+[node name="Inimigo4" parent="." unique_id=1361366603 instance=ExtResource("5_f2txt")]
+position = Vector2(777, 174)
+scale = Vector2(2.6399927, 2.5199964)
+
+[node name="HUD" parent="." unique_id=1315282476 instance=ExtResource("6_1ainy")]
