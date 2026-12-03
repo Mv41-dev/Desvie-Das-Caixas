@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://cd3c4sr8qfy57"]
+
+[ext_resource type="Script" uid="uid://dpa6l1sbdq4tr" path="res://menu.gd" id="1_cx167"]
+[ext_resource type="Texture2D" uid="uid://dtvwwgvic5ewj" path="res://night_sky/png/night sky.png" id="1_ylpcl"]
+[ext_resource type="Texture2D" uid="uid://dxk1ch6vplo13" path="res://play_normal.png" id="2_cx167"]
+[ext_resource type="Texture2D" uid="uid://bxkw86yfhad2w" path="res://exit_normal.png" id="3_dolsu"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_itd1l"]
+font_size = 64
+
+[node name="Control" type="Control" unique_id=2011896022]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_cx167")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1784010912]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 649.0
+scale = Vector2(0.92000043, 1)
+texture = ExtResource("1_ylpcl")
+
+[node name="Label" type="Label" parent="TextureRect" unique_id=94973088]
+layout_mode = 0
+offset_left = 339.13028
+offset_top = 107.0
+offset_right = 929.13025
+offset_bottom = 195.0
+text = "DESVIE DAS CAIXAS"
+label_settings = SubResource("LabelSettings_itd1l")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1139927845]
+layout_mode = 0
+offset_left = 265.99997
+offset_top = 288.99997
+offset_right = 1116.0
+offset_bottom = 973.0
+scale = Vector2(0.72462124, 0.4132028)
+
+[node name="BtnJogar" type="Button" parent="VBoxContainer" unique_id=423608590]
+layout_mode = 2
+icon = ExtResource("2_cx167")
+
+[node name="BtnSair" type="Button" parent="VBoxContainer" unique_id=1923442570]
+layout_mode = 2
+icon = ExtResource("3_dolsu")
+
+[connection signal="pressed" from="VBoxContainer/BtnJogar" to="." method="_on_btn_jogar_pressed"]
+[connection signal="pressed" from="VBoxContainer/BtnSair" to="." method="_on_btn_sair_pressed"]

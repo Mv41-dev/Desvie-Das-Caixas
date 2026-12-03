@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://cmtedc2avds0h"]
+
+[ext_resource type="Script" uid="uid://bi4im66frcc80" path="res://drone.gd" id="1_d5du7"]
+[ext_resource type="Texture2D" uid="uid://0hiokbiqupcm" path="res://Drone/Drone.png" id="1_uvgqj"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_cathe"]
+radius = 23.0
+height = 66.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d5du7"]
+atlas = ExtResource("1_uvgqj")
+region = Rect2(0, 288, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_puw62"]
+atlas = ExtResource("1_uvgqj")
+region = Rect2(96, 288, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_30i2v"]
+atlas = ExtResource("1_uvgqj")
+region = Rect2(192, 288, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ardpj"]
+atlas = ExtResource("1_uvgqj")
+region = Rect2(288, 288, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2bwtr"]
+atlas = ExtResource("1_uvgqj")
+region = Rect2(384, 288, 96, 96)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_itd1l"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d5du7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_puw62")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_30i2v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ardpj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2bwtr")
+}],
+"loop": 1,
+"name": &"fly",
+"speed": 5.0
+}]
+
+[node name="Drone" type="CharacterBody2D" unique_id=491325705]
+position = Vector2(578, 324)
+script = ExtResource("1_d5du7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=902813765]
+position = Vector2(6, 0)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_cathe")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=875504886]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1535542155]
+sprite_frames = SubResource("SpriteFrames_itd1l")
+animation = &"fly"
+frame = 1
+frame_progress = 0.89780855

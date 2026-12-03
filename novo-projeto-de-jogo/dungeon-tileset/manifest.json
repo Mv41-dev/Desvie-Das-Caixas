@@ -1,0 +1,946 @@
+{
+ "pack": "dungeon-tileset",
+ "seed": 1017,
+ "sheets": [
+  {
+   "file": "sheets/dungeon_16x16.png",
+   "cell": 16,
+   "cols": 8,
+   "rows": 6,
+   "cells": [
+    {
+     "name": "wall_auto_00",
+     "kind": "tile",
+     "x": 0,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 0,
+     "file": "single/dungeon_16x16/wall_auto_00.png"
+    },
+    {
+     "name": "wall_auto_01",
+     "kind": "tile",
+     "x": 16,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 1,
+     "file": "single/dungeon_16x16/wall_auto_01.png"
+    },
+    {
+     "name": "wall_auto_02",
+     "kind": "tile",
+     "x": 32,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 2,
+     "file": "single/dungeon_16x16/wall_auto_02.png"
+    },
+    {
+     "name": "wall_auto_03",
+     "kind": "tile",
+     "x": 48,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 3,
+     "file": "single/dungeon_16x16/wall_auto_03.png"
+    },
+    {
+     "name": "wall_auto_04",
+     "kind": "tile",
+     "x": 64,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 4,
+     "file": "single/dungeon_16x16/wall_auto_04.png"
+    },
+    {
+     "name": "wall_auto_05",
+     "kind": "tile",
+     "x": 80,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 5,
+     "file": "single/dungeon_16x16/wall_auto_05.png"
+    },
+    {
+     "name": "wall_auto_06",
+     "kind": "tile",
+     "x": 96,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 6,
+     "file": "single/dungeon_16x16/wall_auto_06.png"
+    },
+    {
+     "name": "wall_auto_07",
+     "kind": "tile",
+     "x": 112,
+     "y": 0,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 7,
+     "file": "single/dungeon_16x16/wall_auto_07.png"
+    },
+    {
+     "name": "wall_auto_08",
+     "kind": "tile",
+     "x": 0,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 8,
+     "file": "single/dungeon_16x16/wall_auto_08.png"
+    },
+    {
+     "name": "wall_auto_09",
+     "kind": "tile",
+     "x": 16,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 9,
+     "file": "single/dungeon_16x16/wall_auto_09.png"
+    },
+    {
+     "name": "wall_auto_10",
+     "kind": "tile",
+     "x": 32,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 10,
+     "file": "single/dungeon_16x16/wall_auto_10.png"
+    },
+    {
+     "name": "wall_auto_11",
+     "kind": "tile",
+     "x": 48,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 11,
+     "file": "single/dungeon_16x16/wall_auto_11.png"
+    },
+    {
+     "name": "wall_auto_12",
+     "kind": "tile",
+     "x": 64,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 12,
+     "file": "single/dungeon_16x16/wall_auto_12.png"
+    },
+    {
+     "name": "wall_auto_13",
+     "kind": "tile",
+     "x": 80,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 13,
+     "file": "single/dungeon_16x16/wall_auto_13.png"
+    },
+    {
+     "name": "wall_auto_14",
+     "kind": "tile",
+     "x": 96,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 14,
+     "file": "single/dungeon_16x16/wall_auto_14.png"
+    },
+    {
+     "name": "wall_auto_15",
+     "kind": "tile",
+     "x": 112,
+     "y": 16,
+     "w": 16,
+     "h": 16,
+     "autotile": "wall",
+     "mask": 15,
+     "file": "single/dungeon_16x16/wall_auto_15.png"
+    },
+    {
+     "name": "floor_0",
+     "kind": "tile",
+     "x": 0,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/floor_0.png"
+    },
+    {
+     "name": "floor_1",
+     "kind": "tile",
+     "x": 16,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/floor_1.png"
+    },
+    {
+     "name": "floor_2",
+     "kind": "tile",
+     "x": 32,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/floor_2.png"
+    },
+    {
+     "name": "floor_3",
+     "kind": "tile",
+     "x": 48,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/floor_3.png"
+    },
+    {
+     "name": "floor_cracked",
+     "kind": "tile",
+     "x": 64,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/floor_cracked.png"
+    },
+    {
+     "name": "floor_moss",
+     "kind": "tile",
+     "x": 80,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/floor_moss.png"
+    },
+    {
+     "name": "floor_grate",
+     "kind": "tile",
+     "x": 96,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/floor_grate.png"
+    },
+    {
+     "name": "floor_puddle",
+     "kind": "tile",
+     "x": 112,
+     "y": 32,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/floor_puddle.png"
+    },
+    {
+     "name": "wall_solid",
+     "kind": "tile",
+     "x": 0,
+     "y": 48,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/wall_solid.png"
+    },
+    {
+     "name": "stairs_down",
+     "kind": "tile",
+     "x": 16,
+     "y": 48,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/stairs_down.png"
+    },
+    {
+     "name": "stairs_up",
+     "kind": "tile",
+     "x": 32,
+     "y": 48,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/stairs_up.png"
+    },
+    {
+     "name": "void",
+     "kind": "tile",
+     "x": 48,
+     "y": 48,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/void.png"
+    },
+    {
+     "name": "door_closed",
+     "kind": "sprite",
+     "x": 64,
+     "y": 48,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/door_closed.png"
+    },
+    {
+     "name": "door_open",
+     "kind": "sprite",
+     "x": 80,
+     "y": 48,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/door_open.png"
+    },
+    {
+     "name": "chest_closed",
+     "kind": "sprite",
+     "x": 96,
+     "y": 48,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/chest_closed.png"
+    },
+    {
+     "name": "chest_open",
+     "kind": "sprite",
+     "x": 112,
+     "y": 48,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/chest_open.png"
+    },
+    {
+     "name": "torch",
+     "kind": "sprite",
+     "x": 0,
+     "y": 64,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/torch.png"
+    },
+    {
+     "name": "barrel",
+     "kind": "sprite",
+     "x": 16,
+     "y": 64,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/barrel.png"
+    },
+    {
+     "name": "crate",
+     "kind": "sprite",
+     "x": 32,
+     "y": 64,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/crate.png"
+    },
+    {
+     "name": "skull",
+     "kind": "sprite",
+     "x": 48,
+     "y": 64,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/skull.png"
+    },
+    {
+     "name": "bones",
+     "kind": "sprite",
+     "x": 64,
+     "y": 64,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/bones.png"
+    },
+    {
+     "name": "key",
+     "kind": "sprite",
+     "x": 80,
+     "y": 64,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/key.png"
+    },
+    {
+     "name": "coins",
+     "kind": "sprite",
+     "x": 96,
+     "y": 64,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/coins.png"
+    },
+    {
+     "name": "potion",
+     "kind": "sprite",
+     "x": 112,
+     "y": 64,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/potion.png"
+    },
+    {
+     "name": "lever",
+     "kind": "sprite",
+     "x": 0,
+     "y": 80,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/lever.png"
+    },
+    {
+     "name": "spikes",
+     "kind": "sprite",
+     "x": 16,
+     "y": 80,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/spikes.png"
+    },
+    {
+     "name": "banner",
+     "kind": "sprite",
+     "x": 32,
+     "y": 80,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/banner.png"
+    },
+    {
+     "name": "pot",
+     "kind": "sprite",
+     "x": 48,
+     "y": 80,
+     "w": 16,
+     "h": 16,
+     "file": "single/dungeon_16x16/pot.png"
+    }
+   ]
+  },
+  {
+   "file": "sheets/dungeon_32x32.png",
+   "cell": 32,
+   "cols": 8,
+   "rows": 6,
+   "cells": [
+    {
+     "name": "wall_auto_00",
+     "kind": "tile",
+     "x": 0,
+     "y": 0,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 0,
+     "file": "single/dungeon_32x32/wall_auto_00.png"
+    },
+    {
+     "name": "wall_auto_01",
+     "kind": "tile",
+     "x": 32,
+     "y": 0,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 1,
+     "file": "single/dungeon_32x32/wall_auto_01.png"
+    },
+    {
+     "name": "wall_auto_02",
+     "kind": "tile",
+     "x": 64,
+     "y": 0,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 2,
+     "file": "single/dungeon_32x32/wall_auto_02.png"
+    },
+    {
+     "name": "wall_auto_03",
+     "kind": "tile",
+     "x": 96,
+     "y": 0,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 3,
+     "file": "single/dungeon_32x32/wall_auto_03.png"
+    },
+    {
+     "name": "wall_auto_04",
+     "kind": "tile",
+     "x": 128,
+     "y": 0,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 4,
+     "file": "single/dungeon_32x32/wall_auto_04.png"
+    },
+    {
+     "name": "wall_auto_05",
+     "kind": "tile",
+     "x": 160,
+     "y": 0,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 5,
+     "file": "single/dungeon_32x32/wall_auto_05.png"
+    },
+    {
+     "name": "wall_auto_06",
+     "kind": "tile",
+     "x": 192,
+     "y": 0,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 6,
+     "file": "single/dungeon_32x32/wall_auto_06.png"
+    },
+    {
+     "name": "wall_auto_07",
+     "kind": "tile",
+     "x": 224,
+     "y": 0,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 7,
+     "file": "single/dungeon_32x32/wall_auto_07.png"
+    },
+    {
+     "name": "wall_auto_08",
+     "kind": "tile",
+     "x": 0,
+     "y": 32,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 8,
+     "file": "single/dungeon_32x32/wall_auto_08.png"
+    },
+    {
+     "name": "wall_auto_09",
+     "kind": "tile",
+     "x": 32,
+     "y": 32,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 9,
+     "file": "single/dungeon_32x32/wall_auto_09.png"
+    },
+    {
+     "name": "wall_auto_10",
+     "kind": "tile",
+     "x": 64,
+     "y": 32,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 10,
+     "file": "single/dungeon_32x32/wall_auto_10.png"
+    },
+    {
+     "name": "wall_auto_11",
+     "kind": "tile",
+     "x": 96,
+     "y": 32,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 11,
+     "file": "single/dungeon_32x32/wall_auto_11.png"
+    },
+    {
+     "name": "wall_auto_12",
+     "kind": "tile",
+     "x": 128,
+     "y": 32,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 12,
+     "file": "single/dungeon_32x32/wall_auto_12.png"
+    },
+    {
+     "name": "wall_auto_13",
+     "kind": "tile",
+     "x": 160,
+     "y": 32,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 13,
+     "file": "single/dungeon_32x32/wall_auto_13.png"
+    },
+    {
+     "name": "wall_auto_14",
+     "kind": "tile",
+     "x": 192,
+     "y": 32,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 14,
+     "file": "single/dungeon_32x32/wall_auto_14.png"
+    },
+    {
+     "name": "wall_auto_15",
+     "kind": "tile",
+     "x": 224,
+     "y": 32,
+     "w": 32,
+     "h": 32,
+     "autotile": "wall",
+     "mask": 15,
+     "file": "single/dungeon_32x32/wall_auto_15.png"
+    },
+    {
+     "name": "floor_0",
+     "kind": "tile",
+     "x": 0,
+     "y": 64,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/floor_0.png"
+    },
+    {
+     "name": "floor_1",
+     "kind": "tile",
+     "x": 32,
+     "y": 64,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/floor_1.png"
+    },
+    {
+     "name": "floor_2",
+     "kind": "tile",
+     "x": 64,
+     "y": 64,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/floor_2.png"
+    },
+    {
+     "name": "floor_3",
+     "kind": "tile",
+     "x": 96,
+     "y": 64,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/floor_3.png"
+    },
+    {
+     "name": "floor_cracked",
+     "kind": "tile",
+     "x": 128,
+     "y": 64,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/floor_cracked.png"
+    },
+    {
+     "name": "floor_moss",
+     "kind": "tile",
+     "x": 160,
+     "y": 64,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/floor_moss.png"
+    },
+    {
+     "name": "floor_grate",
+     "kind": "tile",
+     "x": 192,
+     "y": 64,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/floor_grate.png"
+    },
+    {
+     "name": "floor_puddle",
+     "kind": "tile",
+     "x": 224,
+     "y": 64,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/floor_puddle.png"
+    },
+    {
+     "name": "wall_solid",
+     "kind": "tile",
+     "x": 0,
+     "y": 96,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/wall_solid.png"
+    },
+    {
+     "name": "stairs_down",
+     "kind": "tile",
+     "x": 32,
+     "y": 96,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/stairs_down.png"
+    },
+    {
+     "name": "stairs_up",
+     "kind": "tile",
+     "x": 64,
+     "y": 96,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/stairs_up.png"
+    },
+    {
+     "name": "void",
+     "kind": "tile",
+     "x": 96,
+     "y": 96,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/void.png"
+    },
+    {
+     "name": "door_closed",
+     "kind": "sprite",
+     "x": 128,
+     "y": 96,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/door_closed.png"
+    },
+    {
+     "name": "door_open",
+     "kind": "sprite",
+     "x": 160,
+     "y": 96,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/door_open.png"
+    },
+    {
+     "name": "chest_closed",
+     "kind": "sprite",
+     "x": 192,
+     "y": 96,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/chest_closed.png"
+    },
+    {
+     "name": "chest_open",
+     "kind": "sprite",
+     "x": 224,
+     "y": 96,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/chest_open.png"
+    },
+    {
+     "name": "torch",
+     "kind": "sprite",
+     "x": 0,
+     "y": 128,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/torch.png"
+    },
+    {
+     "name": "barrel",
+     "kind": "sprite",
+     "x": 32,
+     "y": 128,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/barrel.png"
+    },
+    {
+     "name": "crate",
+     "kind": "sprite",
+     "x": 64,
+     "y": 128,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/crate.png"
+    },
+    {
+     "name": "skull",
+     "kind": "sprite",
+     "x": 96,
+     "y": 128,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/skull.png"
+    },
+    {
+     "name": "bones",
+     "kind": "sprite",
+     "x": 128,
+     "y": 128,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/bones.png"
+    },
+    {
+     "name": "key",
+     "kind": "sprite",
+     "x": 160,
+     "y": 128,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/key.png"
+    },
+    {
+     "name": "coins",
+     "kind": "sprite",
+     "x": 192,
+     "y": 128,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/coins.png"
+    },
+    {
+     "name": "potion",
+     "kind": "sprite",
+     "x": 224,
+     "y": 128,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/potion.png"
+    },
+    {
+     "name": "lever",
+     "kind": "sprite",
+     "x": 0,
+     "y": 160,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/lever.png"
+    },
+    {
+     "name": "spikes",
+     "kind": "sprite",
+     "x": 32,
+     "y": 160,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/spikes.png"
+    },
+    {
+     "name": "banner",
+     "kind": "sprite",
+     "x": 64,
+     "y": 160,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/banner.png"
+    },
+    {
+     "name": "pot",
+     "kind": "sprite",
+     "x": 96,
+     "y": 160,
+     "w": 32,
+     "h": 32,
+     "file": "single/dungeon_32x32/pot.png"
+    }
+   ]
+  }
+ ],
+ "materials": {
+  "wall": {
+   "inner": [
+    [
+     120,
+     98,
+     84
+    ],
+    [
+     138,
+     114,
+     96
+    ],
+    [
+     156,
+     130,
+     108
+    ],
+    [
+     104,
+     84,
+     72
+    ],
+    [
+     70,
+     56,
+     50
+    ],
+    [
+     184,
+     160,
+     136
+    ]
+   ],
+   "outer": [
+    [
+     74,
+     66,
+     80
+    ],
+    [
+     86,
+     77,
+     92
+    ],
+    [
+     98,
+     88,
+     104
+    ],
+    [
+     62,
+     55,
+     68
+    ],
+    [
+     44,
+     38,
+     50
+    ],
+    [
+     40,
+     35,
+     46
+    ]
+   ]
+  }
+ }
+}

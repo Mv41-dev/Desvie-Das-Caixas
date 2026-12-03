@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://2wvp3407edd6"]
+
+[ext_resource type="Texture2D" uid="uid://djabvxg52x8a6" path="res://night_sky/png/0.png" id="1_2pwms"]
+[ext_resource type="Texture2D" uid="uid://66ycga6ohl2f" path="res://night_sky/png/1.png" id="2_xoild"]
+[ext_resource type="Texture2D" uid="uid://kyhaa84op8o5" path="res://night_sky/png/2.png" id="3_kwhg4"]
+[ext_resource type="Texture2D" uid="uid://cnw2nu0ara4vh" path="res://night_sky/png/3.png" id="4_hy12d"]
+
+[node name="ParallaxBackground" type="ParallaxBackground" unique_id=1607002522]
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="." unique_id=298578118]
+motion_scale = Vector2(0, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer" unique_id=452150708]
+position = Vector2(573, 324)
+scale = Vector2(0.9015625, 1.8)
+texture = ExtResource("1_2pwms")
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="." unique_id=1212566146]
+motion_scale = Vector2(0, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer2" unique_id=1614542863]
+position = Vector2(658.00006, 198)
+scale = Vector2(0.9007813, 0.9305556)
+texture = ExtResource("2_xoild")
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="." unique_id=1405610796]
+motion_scale = Vector2(0.5, 0.5)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer3" unique_id=863972556]
+position = Vector2(575.5, 323.49997)
+scale = Vector2(0.89765626, 1.786111)
+texture = ExtResource("3_kwhg4")
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="." unique_id=976819670]
+motion_scale = Vector2(0.6, 0.6)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer4" unique_id=1769707688]
+position = Vector2(575.5, 325.5)
+scale = Vector2(0.89765626, 1.7972221)
+texture = ExtResource("4_hy12d")
