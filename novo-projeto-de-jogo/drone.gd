@@ -64,8 +64,5 @@ func _on_invulnerability_timer_timeout():
 
 
 func die():
-	print("Game Over - O drone morreu!")
-
 	Global.health = 3
-
-	get_tree().reload_current_scene()
+	get_tree().change_scene_to_file("res://game_over.tscn")

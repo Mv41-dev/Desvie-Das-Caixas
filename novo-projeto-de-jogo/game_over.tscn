@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bn85r4dbik8y4"]
+
+[ext_resource type="Script" uid="uid://ppxe6qawfps0" path="res://game_over.gd" id="1_y26ei"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_itd1l"]
+font_size = 64
+
+[node name="GameOver" type="Control" unique_id=1330838632]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_y26ei")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1607816074]
+layout_mode = 0
+offset_right = 1203.0
+offset_bottom = 681.0
+color = Color(0, 0, 0, 0.2509804)
+
+[node name="Label" type="Label" parent="." unique_id=1460418061]
+layout_mode = 0
+offset_left = 334.0
+offset_top = 150.0
+offset_right = 817.0
+offset_bottom = 238.0
+text = "VOCÊ PERDEU!!!"
+label_settings = SubResource("LabelSettings_itd1l")
+
+[node name="Button" type="Button" parent="." unique_id=379390306]
+layout_mode = 0
+offset_left = 443.00003
+offset_top = 397.0
+offset_right = 597.0
+offset_bottom = 428.0
+scale = Vector2(1.6400013, 1.4399987)
+text = "Tentar Novamente"
+
+[node name="Button2" type="Button" parent="." unique_id=1273166808]
+layout_mode = 0
+offset_left = 442.0
+offset_top = 446.0
+offset_right = 566.0
+offset_bottom = 477.0
+scale = Vector2(2.0400004, 1.4)
+text = "Menu Principal"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

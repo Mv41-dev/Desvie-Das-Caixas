@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://n6a311ewsl6e"]
 
+[ext_resource type="Script" uid="uid://bhsccmejcorwm" path="res://level.gd" id="1_n6hdu"]
 [ext_resource type="Texture2D" uid="uid://cag8l1id634mc" path="res://dungeon-tileset/sheets/dungeon_32x32.png" id="1_vonw3"]
 [ext_resource type="PackedScene" uid="uid://0daxw4ff8ex3" path="res://barrier.tscn" id="2_oi3di"]
 [ext_resource type="PackedScene" uid="uid://cmtedc2avds0h" path="res://drone.tscn" id="3_oi3di"]
@@ -29,6 +30,7 @@ size = Vector2(33, 638)
 size = Vector2(37, 636)
 
 [node name="Level" type="Node2D" unique_id=1160416476]
+script = ExtResource("1_n6hdu")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1044208479]
 position = Vector2(-93, 10)
@@ -65,19 +67,27 @@ position = Vector2(1, 2)
 shape = SubResource("RectangleShape2D_5umrx")
 
 [node name="Inimigo" parent="." unique_id=1591290140 instance=ExtResource("5_f2txt")]
-position = Vector2(910, 369)
+position = Vector2(707.99994, 358)
 scale = Vector2(2.6399927, 2.5199964)
 
 [node name="Inimigo2" parent="." unique_id=185357017 instance=ExtResource("5_f2txt")]
-position = Vector2(908.99994, 536)
+position = Vector2(962.99994, 547)
 scale = Vector2(2.6399927, 2.5199964)
 
 [node name="Inimigo3" parent="." unique_id=1411731947 instance=ExtResource("5_f2txt")]
-position = Vector2(967.9999, 63.000004)
+position = Vector2(953.99994, 20.999996)
 scale = Vector2(2.6399927, 2.5199964)
 
 [node name="Inimigo4" parent="." unique_id=1361366603 instance=ExtResource("5_f2txt")]
-position = Vector2(777, 174)
+position = Vector2(880.99994, 234.99998)
 scale = Vector2(2.6399927, 2.5199964)
 
-[node name="HUD" parent="." unique_id=1315282476 instance=ExtResource("6_1ainy")]
+[node name="Inimigo5" parent="." unique_id=1741660933 instance=ExtResource("5_f2txt")]
+position = Vector2(565.9999, 134)
+scale = Vector2(2.6399927, 2.5199964)
+
+[node name="Inimigo6" parent="." unique_id=1500710501 instance=ExtResource("5_f2txt")]
+position = Vector2(210.99998, 450.99997)
+scale = Vector2(2.6399927, 2.5199964)
+
+[node name="HUD" parent="." unique_id=1137043190 instance=ExtResource("6_1ainy")]

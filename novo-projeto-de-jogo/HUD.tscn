@@ -8,3 +8,15 @@ script = ExtResource("1_k5de2")
 [node name="ScoreText" type="Label" parent="." unique_id=1690800649]
 offset_right = 40.0
 offset_bottom = 23.0
+
+[node name="MensagemLabel" type="Label" parent="." unique_id=1513462772]
+offset_left = 172.0
+offset_top = 32.0
+offset_right = 212.0
+offset_bottom = 55.0
+
+[node name="TempoLabel" type="Label" parent="." unique_id=1434816594]
+offset_left = 176.0
+offset_top = 1.0
+offset_right = 291.0
+offset_bottom = 24.0
