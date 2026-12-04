@@ -48,7 +48,7 @@ rotation = 1.5707964
 scale = Vector2(1, 2)
 
 [node name="Drone" parent="." unique_id=491325705 instance=ExtResource("3_oi3di")]
-position = Vector2(577, 327)
+position = Vector2(565, 327)
 
 [node name="ParallaxBackground" parent="." unique_id=1607002522 instance=ExtResource("4_0b4ue")]
 
